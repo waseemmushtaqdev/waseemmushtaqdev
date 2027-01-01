@@ -11,10 +11,10 @@ Team Lead and Full-Stack Developer in Lahore, Pakistan, with 6+ years of experie
 
 ## Selected work
 
-- **Kameti.pk:** savings committee platform with 45,000 users (Laravel, React)
+- **Kameti.pk:** savings committee platform (Laravel, React)
 - **Reviews Collector:** review platform with an MCP server (Laravel, React)
 - **Northline Residences:** AI chatbot that shows listings and books meetings
-- **Zahra Stores Back Office:** sends up to 300 Shopify orders a day to couriers
+- **Zahra Stores Back Office:** sends Shopify orders to couriers automatically
 
 Most of my work is in private client repositories.
 
